@@ -1,0 +1,45 @@
+{
+  "id": "LI01L003",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Fromahus",
+    "en": "Fromahus",
+    "slug": "fromahus-li01l003"
+  },
+  "code": {
+    "id": "LI01L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI01",
+    "level": 1,
+    "name": {
+      "local": "Vaduz",
+      "en": "Vaduz",
+      "slug": "vaduz-li01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI01",
+      "level": 1,
+      "name": {
+        "local": "Vaduz",
+        "en": "Vaduz",
+        "slug": "vaduz-li01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.132",
+    "lon": "9.533"
+  },
+  "metadata": {},
+  "source": {}
+}

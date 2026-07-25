@@ -1,0 +1,45 @@
+{
+  "id": "LI02L001",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Neugrutt",
+    "en": "Neugrutt",
+    "slug": "neugrutt-li02l001"
+  },
+  "code": {
+    "id": "LI02L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI02",
+    "level": 1,
+    "name": {
+      "local": "Triesen",
+      "en": "Triesen",
+      "slug": "triesen-li02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI02",
+      "level": 1,
+      "name": {
+        "local": "Triesen",
+        "en": "Triesen",
+        "slug": "triesen-li02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.088",
+    "lon": "9.523"
+  },
+  "metadata": {},
+  "source": {}
+}

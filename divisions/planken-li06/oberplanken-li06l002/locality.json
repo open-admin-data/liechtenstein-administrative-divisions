@@ -1,0 +1,45 @@
+{
+  "id": "LI06L002",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Oberplanken",
+    "en": "Oberplanken",
+    "slug": "oberplanken-li06l002"
+  },
+  "code": {
+    "id": "LI06L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI06",
+    "level": 1,
+    "name": {
+      "local": "Planken",
+      "en": "Planken",
+      "slug": "planken-li06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI06",
+      "level": 1,
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.178",
+    "lon": "9.546"
+  },
+  "metadata": {},
+  "source": {}
+}

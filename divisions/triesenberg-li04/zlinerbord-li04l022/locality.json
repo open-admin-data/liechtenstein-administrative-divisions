@@ -1,0 +1,45 @@
+{
+  "id": "LI04L022",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Zlinerbord",
+    "en": "Zlinerbord",
+    "slug": "zlinerbord-li04l022"
+  },
+  "code": {
+    "id": "LI04L022",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.121",
+    "lon": "9.552"
+  },
+  "metadata": {},
+  "source": {}
+}

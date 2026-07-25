@@ -1,0 +1,45 @@
+{
+  "id": "LI04L033",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Under Bual",
+    "en": "Under Bual",
+    "slug": "under-bual-li04l033"
+  },
+  "code": {
+    "id": "LI04L033",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.122",
+    "lon": "9.55"
+  },
+  "metadata": {},
+  "source": {}
+}

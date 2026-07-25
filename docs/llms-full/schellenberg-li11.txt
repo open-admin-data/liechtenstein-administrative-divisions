@@ -1,0 +1,14 @@
+# Schellenberg — Liechtenstein Administrative Divisions
+
+> 1 localitys
+> Code: LI11
+> Coordinates: 47.231, 9.547
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Betsche
+
+Code: LI11L001, Coordinates: 47.227, 9.548
+
+

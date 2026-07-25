@@ -1,0 +1,14 @@
+# Schaan — Liechtenstein Administrative Divisions
+
+> 1 localitys
+> Code: LI05
+> Coordinates: 47.165, 9.51
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Moliholz
+
+Code: LI05L001, Coordinates: 47.156, 9.511
+
+

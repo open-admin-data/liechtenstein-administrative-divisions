@@ -1,0 +1,33 @@
+{
+  "id": "LI05",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Schaan",
+    "en": "Schaan",
+    "slug": "schaan-li05"
+  },
+  "code": {
+    "id": "LI05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.165",
+    "lon": "9.51"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/schaan-li05/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "LI10L002",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Loch",
+    "en": "Loch",
+    "slug": "loch-li10l002"
+  },
+  "code": {
+    "id": "LI10L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI10",
+    "level": 1,
+    "name": {
+      "local": "Ruggell",
+      "en": "Ruggell",
+      "slug": "ruggell-li10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.229",
+    "lon": "9.534"
+  },
+  "metadata": {},
+  "source": {}
+}

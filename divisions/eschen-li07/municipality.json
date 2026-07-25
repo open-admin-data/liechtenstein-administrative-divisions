@@ -1,0 +1,33 @@
+{
+  "id": "LI07",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Eschen",
+    "en": "Eschen",
+    "slug": "eschen-li07"
+  },
+  "code": {
+    "id": "LI07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.211",
+    "lon": "9.522"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/eschen-li07/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

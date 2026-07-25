@@ -1,0 +1,45 @@
+{
+  "id": "LI04L019",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Barg",
+    "en": "Barg",
+    "slug": "barg-li04l019"
+  },
+  "code": {
+    "id": "LI04L019",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.14",
+    "lon": "9.546"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,14 @@
+# Balzers — Liechtenstein Administrative Divisions
+
+> 1 localitys
+> Code: LI03
+> Coordinates: 47.068, 9.503
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Mals
+
+Code: LI03L001, Coordinates: 47.061, 9.496
+
+

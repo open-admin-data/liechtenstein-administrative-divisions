@@ -1,0 +1,184 @@
+# Triesenberg — Liechtenstein Administrative Divisions
+
+> 35 localitys
+> Code: LI04
+> Coordinates: 47.118, 9.541
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Allmeina
+
+Code: LI04L013, Coordinates: 47.13, 9.539
+
+
+### Alpelti
+
+Code: LI04L004, Coordinates: 47.128, 9.558
+
+
+### Barg
+
+Code: LI04L019, Coordinates: 47.14, 9.546
+
+
+### Bi den undera Hotta
+
+Code: LI04L011, Coordinates: 47.108, 9.599
+
+
+### Bim Brunna
+
+Code: LI04L025, Coordinates: 47.125, 9.546
+
+
+### Bim Stall
+
+Code: LI04L026, Coordinates: 47.14, 9.601
+
+
+### Boda
+
+Code: LI04L035, Coordinates: 47.106, 9.543
+
+
+### Bunda
+
+Code: LI04L014, Coordinates: 47.124, 9.555
+
+
+### Eggalti
+
+Code: LI04L028, Coordinates: 47.125, 9.543
+
+
+### Foppa
+
+Code: LI04L008, Coordinates: 47.135, 9.543
+
+
+### Fura
+
+Code: LI04L027, Coordinates: 47.105, 9.546
+
+
+### Gadami
+
+Code: LI04L015, Coordinates: 47.124, 9.548
+
+
+### Gnalp
+
+Code: LI04L017, Coordinates: 47.123, 9.554
+
+
+### Hinderegga
+
+Code: LI04L029, Coordinates: 47.103, 9.543
+
+
+### Hof
+
+Code: LI04L016, Coordinates: 47.127, 9.547
+
+
+### Lavadina
+
+Code: LI04L024, Coordinates: 47.115, 9.555
+
+
+### Malbun
+
+Code: LI04L001, Coordinates: 47.101, 9.61
+
+
+### Masescha
+
+Code: LI04L030, Coordinates: 47.133, 9.545
+
+
+### Mitatsch
+
+Code: LI04L009, Coordinates: 47.125, 9.553
+
+
+### Nasshagga
+
+Code: LI04L032, Coordinates: 47.117, 9.537
+
+
+### Ord
+
+Code: LI04L018, Coordinates: 47.116, 9.555
+
+
+### Parsula
+
+Code: LI04L003, Coordinates: 47.125, 9.551
+
+
+### Rackholtera
+
+Code: LI04L023, Coordinates: 47.12, 9.537
+
+
+### Raibuhel
+
+Code: LI04L010, Coordinates: 47.13, 9.536
+
+
+### Rotenboden
+
+Code: LI04L006, Coordinates: 47.13, 9.538
+
+
+### Ruti
+
+Code: LI04L007, Coordinates: 47.108, 9.545
+
+
+### Silum
+
+Code: LI04L031, Coordinates: 47.132, 9.554
+
+
+### Silumerbord
+
+Code: LI04L012, Coordinates: 47.126, 9.556
+
+
+### Steg
+
+Code: LI04L002, Coordinates: 47.113, 9.575
+
+
+### Steinascht
+
+Code: LI04L005, Coordinates: 47.114, 9.548
+
+
+### Under Bual
+
+Code: LI04L033, Coordinates: 47.122, 9.55
+
+
+### Valuna
+
+Code: LI04L020, Coordinates: 47.085, 9.588
+
+
+### Vordersilum
+
+Code: LI04L034, Coordinates: 47.128, 9.554
+
+
+### Wangerberg
+
+Code: LI04L021, Coordinates: 47.106, 9.545
+
+
+### Zlinerbord
+
+Code: LI04L022, Coordinates: 47.121, 9.552
+
+

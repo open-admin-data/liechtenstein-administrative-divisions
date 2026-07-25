@@ -1,0 +1,45 @@
+{
+  "id": "LI08L002",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Schaanwald",
+    "en": "Schaanwald",
+    "slug": "schaanwald-li08l002"
+  },
+  "code": {
+    "id": "LI08L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI08",
+    "level": 1,
+    "name": {
+      "local": "Mauren",
+      "en": "Mauren",
+      "slug": "mauren-li08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI08",
+      "level": 1,
+      "name": {
+        "local": "Mauren",
+        "en": "Mauren",
+        "slug": "mauren-li08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.212",
+    "lon": "9.562"
+  },
+  "metadata": {},
+  "source": {}
+}

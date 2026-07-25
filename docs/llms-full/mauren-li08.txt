@@ -1,0 +1,19 @@
+# Mauren — Liechtenstein Administrative Divisions
+
+> 2 localitys
+> Code: LI08
+> Coordinates: 47.218, 9.544
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Berg
+
+Code: LI08L001, Coordinates: 47.223, 9.539
+
+
+### Schaanwald
+
+Code: LI08L002, Coordinates: 47.212, 9.562
+
+

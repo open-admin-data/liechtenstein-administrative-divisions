@@ -1,0 +1,72 @@
+# Liechtenstein Administrative Divisions
+
+> Open dataset of Liechtenstein's administrative hierarchy:
+> 11 municipalitys, 56 localitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total municipalitys: 11
+- Total localitys: 56
+- Coordinates: included (all levels)
+- Last updated: 2026-07-25
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All municipalitys (JSON)](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/data/all-municipality.json)
+- [All localitys (JSON)](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/data/all-locality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/data/schema.json)
+
+## Browse by Municipality
+
+- [Vaduz](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/vaduz-li01/) — 3 localitys
+- [Triesen](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/triesen-li02/) — 2 localitys
+- [Balzers](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/balzers-li03/) — 1 localitys
+- [Triesenberg](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/triesenberg-li04/) — 35 localitys
+- [Schaan](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/schaan-li05/) — 1 localitys
+- [Planken](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/planken-li06/) — 3 localitys
+- [Eschen](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/eschen-li07/) — 1 localitys
+- [Mauren](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/mauren-li08/) — 2 localitys
+- [Gamprin](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/gamprin-li09/) — 3 localitys
+- [Ruggell](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/ruggell-li10/) — 4 localitys
+- [Schellenberg](https://github.com/open-admin-data/liechtenstein-administrative-divisions/tree/main/divisions/schellenberg-li11/) — 1 localitys
+
+## Per-Municipality Full Data
+
+- [Vaduz](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/vaduz-li01.txt)
+- [Triesen](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/triesen-li02.txt)
+- [Balzers](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/balzers-li03.txt)
+- [Triesenberg](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/triesenberg-li04.txt)
+- [Schaan](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/schaan-li05.txt)
+- [Planken](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/planken-li06.txt)
+- [Eschen](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/eschen-li07.txt)
+- [Mauren](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/mauren-li08.txt)
+- [Gamprin](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/gamprin-li09.txt)
+- [Ruggell](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/ruggell-li10.txt)
+- [Schellenberg](https://raw.githubusercontent.com/open-admin-data/liechtenstein-administrative-divisions/main/docs/llms-full/schellenberg-li11.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (municipality), 2 (locality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Liechtenstein Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/liechtenstein-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

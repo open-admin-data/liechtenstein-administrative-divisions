@@ -1,0 +1,33 @@
+{
+  "id": "LI04",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Triesenberg",
+    "en": "Triesenberg",
+    "slug": "triesenberg-li04"
+  },
+  "code": {
+    "id": "LI04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.118",
+    "lon": "9.541"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/triesenberg-li04/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

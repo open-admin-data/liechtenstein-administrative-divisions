@@ -1,0 +1,45 @@
+{
+  "id": "LI04L028",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Eggalti",
+    "en": "Eggalti",
+    "slug": "eggalti-li04l028"
+  },
+  "code": {
+    "id": "LI04L028",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.125",
+    "lon": "9.543"
+  },
+  "metadata": {},
+  "source": {}
+}

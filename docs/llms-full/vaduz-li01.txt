@@ -1,0 +1,24 @@
+# Vaduz — Liechtenstein Administrative Divisions
+
+> 3 localitys
+> Code: LI01
+> Coordinates: 47.141, 9.521
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Erbi
+
+Code: LI01L001, Coordinates: 47.139, 9.534
+
+
+### Fromahus
+
+Code: LI01L003, Coordinates: 47.132, 9.533
+
+
+### Vorder Prufatscheng
+
+Code: LI01L002, Coordinates: 47.138, 9.539
+
+

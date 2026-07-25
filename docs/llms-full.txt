@@ -1,0 +1,33 @@
+# Liechtenstein Administrative Divisions — Full Reference
+
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Per-Municipality Data Files
+
+- [Vaduz](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/vaduz-li01.txt) — 3 localitys
+- [Triesen](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/triesen-li02.txt) — 2 localitys
+- [Balzers](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/balzers-li03.txt) — 1 localitys
+- [Triesenberg](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/triesenberg-li04.txt) — 35 localitys
+- [Schaan](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/schaan-li05.txt) — 1 localitys
+- [Planken](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/planken-li06.txt) — 3 localitys
+- [Eschen](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/eschen-li07.txt) — 1 localitys
+- [Mauren](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/mauren-li08.txt) — 2 localitys
+- [Gamprin](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/gamprin-li09.txt) — 3 localitys
+- [Ruggell](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/ruggell-li10.txt) — 4 localitys
+- [Schellenberg](https://github.com/open-admin-data/liechtenstein-administrative-divisions/blob/main/docs/llms-full/schellenberg-li11.txt) — 1 localitys
+
+## Summary
+
+| Municipality | Localitys | 
+|---|---|
+| Vaduz | 3 | 
+| Triesen | 2 | 
+| Balzers | 1 | 
+| Triesenberg | 35 | 
+| Schaan | 1 | 
+| Planken | 3 | 
+| Eschen | 1 | 
+| Mauren | 2 | 
+| Gamprin | 3 | 
+| Ruggell | 4 | 
+| Schellenberg | 1 | 

@@ -1,0 +1,45 @@
+{
+  "id": "LI07L001",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Riethof",
+    "en": "Riethof",
+    "slug": "riethof-li07l001"
+  },
+  "code": {
+    "id": "LI07L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI07",
+    "level": 1,
+    "name": {
+      "local": "Eschen",
+      "en": "Eschen",
+      "slug": "eschen-li07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI07",
+      "level": 1,
+      "name": {
+        "local": "Eschen",
+        "en": "Eschen",
+        "slug": "eschen-li07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.192",
+    "lon": "9.523"
+  },
+  "metadata": {},
+  "source": {}
+}

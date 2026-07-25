@@ -1,0 +1,13 @@
+# Data from Open Admin Data (https://openadmindata.org/li/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/liechtenstein-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.municipality,children_count.locality,zip_codes,geo.lat,geo.lon,source_url
+LI01,1,Gemeinde,Municipality,Vaduz,Vaduz,vaduz-li01,LI01,,,,,,3,,47.141,9.521,https://openadmindata.org/li/municipalities/vaduz-li01/
+LI02,1,Gemeinde,Municipality,Triesen,Triesen,triesen-li02,LI02,,,,,,2,,47.107,9.528,https://openadmindata.org/li/municipalities/triesen-li02/
+LI03,1,Gemeinde,Municipality,Balzers,Balzers,balzers-li03,LI03,,,,,,1,,47.068,9.503,https://openadmindata.org/li/municipalities/balzers-li03/
+LI04,1,Gemeinde,Municipality,Triesenberg,Triesenberg,triesenberg-li04,LI04,,,,,,35,,47.118,9.541,https://openadmindata.org/li/municipalities/triesenberg-li04/
+LI05,1,Gemeinde,Municipality,Schaan,Schaan,schaan-li05,LI05,,,,,,1,,47.165,9.51,https://openadmindata.org/li/municipalities/schaan-li05/
+LI06,1,Gemeinde,Municipality,Planken,Planken,planken-li06,LI06,,,,,,3,,47.185,9.544,https://openadmindata.org/li/municipalities/planken-li06/
+LI07,1,Gemeinde,Municipality,Eschen,Eschen,eschen-li07,LI07,,,,,,1,,47.211,9.522,https://openadmindata.org/li/municipalities/eschen-li07/
+LI08,1,Gemeinde,Municipality,Mauren,Mauren,mauren-li08,LI08,,,,,,2,,47.218,9.544,https://openadmindata.org/li/municipalities/mauren-li08/
+LI09,1,Gemeinde,Municipality,Gamprin,Gamprin,gamprin-li09,LI09,,,,,,3,,47.22,9.506,https://openadmindata.org/li/municipalities/gamprin-li09/
+LI10,1,Gemeinde,Municipality,Ruggell,Ruggell,ruggell-li10,LI10,,,,,,4,,47.233,9.525,https://openadmindata.org/li/municipalities/ruggell-li10/
+LI11,1,Gemeinde,Municipality,Schellenberg,Schellenberg,schellenberg-li11,LI11,,,,,,1,,47.231,9.547,https://openadmindata.org/li/municipalities/schellenberg-li11/

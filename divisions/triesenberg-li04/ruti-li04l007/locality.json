@@ -1,0 +1,45 @@
+{
+  "id": "LI04L007",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ruti",
+    "en": "Ruti",
+    "slug": "ruti-li04l007"
+  },
+  "code": {
+    "id": "LI04L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.108",
+    "lon": "9.545"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "LI04L023",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Rackholtera",
+    "en": "Rackholtera",
+    "slug": "rackholtera-li04l023"
+  },
+  "code": {
+    "id": "LI04L023",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.12",
+    "lon": "9.537"
+  },
+  "metadata": {},
+  "source": {}
+}

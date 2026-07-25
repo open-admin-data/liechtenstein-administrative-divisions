@@ -1,0 +1,45 @@
+{
+  "id": "LI04L005",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Steinascht",
+    "en": "Steinascht",
+    "slug": "steinascht-li04l005"
+  },
+  "code": {
+    "id": "LI04L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.114",
+    "lon": "9.548"
+  },
+  "metadata": {},
+  "source": {}
+}

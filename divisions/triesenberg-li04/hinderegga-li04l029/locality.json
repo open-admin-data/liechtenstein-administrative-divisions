@@ -1,0 +1,45 @@
+{
+  "id": "LI04L029",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Hinderegga",
+    "en": "Hinderegga",
+    "slug": "hinderegga-li04l029"
+  },
+  "code": {
+    "id": "LI04L029",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.103",
+    "lon": "9.543"
+  },
+  "metadata": {},
+  "source": {}
+}

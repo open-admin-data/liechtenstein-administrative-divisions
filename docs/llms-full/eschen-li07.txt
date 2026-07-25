@@ -1,0 +1,14 @@
+# Eschen — Liechtenstein Administrative Divisions
+
+> 1 localitys
+> Code: LI07
+> Coordinates: 47.211, 9.522
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Riethof
+
+Code: LI07L001, Coordinates: 47.192, 9.523
+
+

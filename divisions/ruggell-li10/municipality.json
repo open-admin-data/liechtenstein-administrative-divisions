@@ -1,0 +1,33 @@
+{
+  "id": "LI10",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ruggell",
+    "en": "Ruggell",
+    "slug": "ruggell-li10"
+  },
+  "code": {
+    "id": "LI10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.233",
+    "lon": "9.525"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/ruggell-li10/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

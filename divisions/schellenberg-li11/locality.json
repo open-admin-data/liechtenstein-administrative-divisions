@@ -1,0 +1,47 @@
+[
+  {
+    "id": "LI11L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Betsche",
+      "en": "Betsche",
+      "slug": "betsche-li11l001"
+    },
+    "code": {
+      "id": "LI11L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI11",
+      "level": 1,
+      "name": {
+        "local": "Schellenberg",
+        "en": "Schellenberg",
+        "slug": "schellenberg-li11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI11",
+        "level": 1,
+        "name": {
+          "local": "Schellenberg",
+          "en": "Schellenberg",
+          "slug": "schellenberg-li11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.227",
+      "lon": "9.548"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

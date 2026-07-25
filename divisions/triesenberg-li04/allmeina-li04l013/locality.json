@@ -1,0 +1,45 @@
+{
+  "id": "LI04L013",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Allmeina",
+    "en": "Allmeina",
+    "slug": "allmeina-li04l013"
+  },
+  "code": {
+    "id": "LI04L013",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI04",
+    "level": 1,
+    "name": {
+      "local": "Triesenberg",
+      "en": "Triesenberg",
+      "slug": "triesenberg-li04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.13",
+    "lon": "9.539"
+  },
+  "metadata": {},
+  "source": {}
+}

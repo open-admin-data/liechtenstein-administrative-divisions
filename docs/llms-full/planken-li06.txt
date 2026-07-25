@@ -1,0 +1,24 @@
+# Planken — Liechtenstein Administrative Divisions
+
+> 3 localitys
+> Code: LI06
+> Coordinates: 47.185, 9.544
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Nendeln
+
+Code: LI06L003, Coordinates: 47.198, 9.543
+
+
+### Ober Stall
+
+Code: LI06L001, Coordinates: 47.177, 9.546
+
+
+### Oberplanken
+
+Code: LI06L002, Coordinates: 47.178, 9.546
+
+

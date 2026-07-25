@@ -1,0 +1,33 @@
+{
+  "id": "LI01",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Vaduz",
+    "en": "Vaduz",
+    "slug": "vaduz-li01"
+  },
+  "code": {
+    "id": "LI01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.141",
+    "lon": "9.521"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/vaduz-li01/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

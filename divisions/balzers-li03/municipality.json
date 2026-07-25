@@ -1,0 +1,33 @@
+{
+  "id": "LI03",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Balzers",
+    "en": "Balzers",
+    "slug": "balzers-li03"
+  },
+  "code": {
+    "id": "LI03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.068",
+    "lon": "9.503"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/balzers-li03/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

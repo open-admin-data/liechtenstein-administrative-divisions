@@ -1,0 +1,45 @@
+{
+  "id": "LI06L001",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ober Stall",
+    "en": "Ober Stall",
+    "slug": "ober-stall-li06l001"
+  },
+  "code": {
+    "id": "LI06L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI06",
+    "level": 1,
+    "name": {
+      "local": "Planken",
+      "en": "Planken",
+      "slug": "planken-li06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI06",
+      "level": 1,
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.177",
+    "lon": "9.546"
+  },
+  "metadata": {},
+  "source": {}
+}

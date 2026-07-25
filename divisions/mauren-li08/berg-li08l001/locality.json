@@ -1,0 +1,45 @@
+{
+  "id": "LI08L001",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Berg",
+    "en": "Berg",
+    "slug": "berg-li08l001"
+  },
+  "code": {
+    "id": "LI08L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI08",
+    "level": 1,
+    "name": {
+      "local": "Mauren",
+      "en": "Mauren",
+      "slug": "mauren-li08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI08",
+      "level": 1,
+      "name": {
+        "local": "Mauren",
+        "en": "Mauren",
+        "slug": "mauren-li08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.223",
+    "lon": "9.539"
+  },
+  "metadata": {},
+  "source": {}
+}

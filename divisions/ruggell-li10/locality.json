@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LI10L003",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Badal",
+      "en": "Badal",
+      "slug": "badal-li10l003"
+    },
+    "code": {
+      "id": "LI10L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.229",
+      "lon": "9.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI10L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Breita",
+      "en": "Breita",
+      "slug": "breita-li10l001"
+    },
+    "code": {
+      "id": "LI10L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.226",
+      "lon": "9.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI10L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Loch",
+      "en": "Loch",
+      "slug": "loch-li10l002"
+    },
+    "code": {
+      "id": "LI10L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.229",
+      "lon": "9.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI10L004",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lums",
+      "en": "Lums",
+      "slug": "lums-li10l004"
+    },
+    "code": {
+      "id": "LI10L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.225",
+      "lon": "9.526"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

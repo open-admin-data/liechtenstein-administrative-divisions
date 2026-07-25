@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "LI09L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bendern",
+      "en": "Bendern",
+      "slug": "bendern-li09l001"
+    },
+    "code": {
+      "id": "LI09L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI09",
+      "level": 1,
+      "name": {
+        "local": "Gamprin",
+        "en": "Gamprin",
+        "slug": "gamprin-li09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI09",
+        "level": 1,
+        "name": {
+          "local": "Gamprin",
+          "en": "Gamprin",
+          "slug": "gamprin-li09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.212",
+      "lon": "9.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Malbun",
+      "en": "Malbun",
+      "slug": "malbun-li04l001"
+    },
+    "code": {
+      "id": "LI04L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.101",
+      "lon": "9.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Steg",
+      "en": "Steg",
+      "slug": "steg-li04l002"
+    },
+    "code": {
+      "id": "LI04L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.113",
+      "lon": "9.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L003",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Parsula",
+      "en": "Parsula",
+      "slug": "parsula-li04l003"
+    },
+    "code": {
+      "id": "LI04L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.125",
+      "lon": "9.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L004",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Alpelti",
+      "en": "Alpelti",
+      "slug": "alpelti-li04l004"
+    },
+    "code": {
+      "id": "LI04L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.128",
+      "lon": "9.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI08L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Berg",
+      "en": "Berg",
+      "slug": "berg-li08l001"
+    },
+    "code": {
+      "id": "LI08L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI08",
+      "level": 1,
+      "name": {
+        "local": "Mauren",
+        "en": "Mauren",
+        "slug": "mauren-li08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI08",
+        "level": 1,
+        "name": {
+          "local": "Mauren",
+          "en": "Mauren",
+          "slug": "mauren-li08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.223",
+      "lon": "9.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI01L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Erbi",
+      "en": "Erbi",
+      "slug": "erbi-li01l001"
+    },
+    "code": {
+      "id": "LI01L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI01",
+      "level": 1,
+      "name": {
+        "local": "Vaduz",
+        "en": "Vaduz",
+        "slug": "vaduz-li01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI01",
+        "level": 1,
+        "name": {
+          "local": "Vaduz",
+          "en": "Vaduz",
+          "slug": "vaduz-li01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.139",
+      "lon": "9.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI10L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Breita",
+      "en": "Breita",
+      "slug": "breita-li10l001"
+    },
+    "code": {
+      "id": "LI10L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.226",
+      "lon": "9.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L005",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Steinascht",
+      "en": "Steinascht",
+      "slug": "steinascht-li04l005"
+    },
+    "code": {
+      "id": "LI04L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.114",
+      "lon": "9.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L006",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rotenboden",
+      "en": "Rotenboden",
+      "slug": "rotenboden-li04l006"
+    },
+    "code": {
+      "id": "LI04L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.13",
+      "lon": "9.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L007",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ruti",
+      "en": "Ruti",
+      "slug": "ruti-li04l007"
+    },
+    "code": {
+      "id": "LI04L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.108",
+      "lon": "9.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI10L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Loch",
+      "en": "Loch",
+      "slug": "loch-li10l002"
+    },
+    "code": {
+      "id": "LI10L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.229",
+      "lon": "9.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI09L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hofe",
+      "en": "Hofe",
+      "slug": "hofe-li09l002"
+    },
+    "code": {
+      "id": "LI09L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI09",
+      "level": 1,
+      "name": {
+        "local": "Gamprin",
+        "en": "Gamprin",
+        "slug": "gamprin-li09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI09",
+        "level": 1,
+        "name": {
+          "local": "Gamprin",
+          "en": "Gamprin",
+          "slug": "gamprin-li09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.223",
+      "lon": "9.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L008",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Foppa",
+      "en": "Foppa",
+      "slug": "foppa-li04l008"
+    },
+    "code": {
+      "id": "LI04L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.135",
+      "lon": "9.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI03L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mals",
+      "en": "Mals",
+      "slug": "mals-li03l001"
+    },
+    "code": {
+      "id": "LI03L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI03",
+      "level": 1,
+      "name": {
+        "local": "Balzers",
+        "en": "Balzers",
+        "slug": "balzers-li03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI03",
+        "level": 1,
+        "name": {
+          "local": "Balzers",
+          "en": "Balzers",
+          "slug": "balzers-li03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.061",
+      "lon": "9.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L009",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mitatsch",
+      "en": "Mitatsch",
+      "slug": "mitatsch-li04l009"
+    },
+    "code": {
+      "id": "LI04L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.125",
+      "lon": "9.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI10L003",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Badal",
+      "en": "Badal",
+      "slug": "badal-li10l003"
+    },
+    "code": {
+      "id": "LI10L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.229",
+      "lon": "9.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI08L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Schaanwald",
+      "en": "Schaanwald",
+      "slug": "schaanwald-li08l002"
+    },
+    "code": {
+      "id": "LI08L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI08",
+      "level": 1,
+      "name": {
+        "local": "Mauren",
+        "en": "Mauren",
+        "slug": "mauren-li08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI08",
+        "level": 1,
+        "name": {
+          "local": "Mauren",
+          "en": "Mauren",
+          "slug": "mauren-li08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.212",
+      "lon": "9.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L010",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Raibuhel",
+      "en": "Raibuhel",
+      "slug": "raibuhel-li04l010"
+    },
+    "code": {
+      "id": "LI04L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.13",
+      "lon": "9.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L011",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bi den undera Hotta",
+      "en": "Bi den undera Hotta",
+      "slug": "bi-den-undera-hotta-li04l011"
+    },
+    "code": {
+      "id": "LI04L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.108",
+      "lon": "9.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L012",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Silumerbord",
+      "en": "Silumerbord",
+      "slug": "silumerbord-li04l012"
+    },
+    "code": {
+      "id": "LI04L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.126",
+      "lon": "9.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI05L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Moliholz",
+      "en": "Moliholz",
+      "slug": "moliholz-li05l001"
+    },
+    "code": {
+      "id": "LI05L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI05",
+      "level": 1,
+      "name": {
+        "local": "Schaan",
+        "en": "Schaan",
+        "slug": "schaan-li05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI05",
+        "level": 1,
+        "name": {
+          "local": "Schaan",
+          "en": "Schaan",
+          "slug": "schaan-li05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.156",
+      "lon": "9.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L013",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Allmeina",
+      "en": "Allmeina",
+      "slug": "allmeina-li04l013"
+    },
+    "code": {
+      "id": "LI04L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.13",
+      "lon": "9.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L014",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bunda",
+      "en": "Bunda",
+      "slug": "bunda-li04l014"
+    },
+    "code": {
+      "id": "LI04L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.124",
+      "lon": "9.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI07L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Riethof",
+      "en": "Riethof",
+      "slug": "riethof-li07l001"
+    },
+    "code": {
+      "id": "LI07L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI07",
+      "level": 1,
+      "name": {
+        "local": "Eschen",
+        "en": "Eschen",
+        "slug": "eschen-li07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI07",
+        "level": 1,
+        "name": {
+          "local": "Eschen",
+          "en": "Eschen",
+          "slug": "eschen-li07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.192",
+      "lon": "9.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L015",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gadami",
+      "en": "Gadami",
+      "slug": "gadami-li04l015"
+    },
+    "code": {
+      "id": "LI04L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.124",
+      "lon": "9.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI06L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ober Stall",
+      "en": "Ober Stall",
+      "slug": "ober-stall-li06l001"
+    },
+    "code": {
+      "id": "LI06L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI06",
+      "level": 1,
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI06",
+        "level": 1,
+        "name": {
+          "local": "Planken",
+          "en": "Planken",
+          "slug": "planken-li06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.177",
+      "lon": "9.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI09L003",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Studaberg",
+      "en": "Studaberg",
+      "slug": "studaberg-li09l003"
+    },
+    "code": {
+      "id": "LI09L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI09",
+      "level": 1,
+      "name": {
+        "local": "Gamprin",
+        "en": "Gamprin",
+        "slug": "gamprin-li09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI09",
+        "level": 1,
+        "name": {
+          "local": "Gamprin",
+          "en": "Gamprin",
+          "slug": "gamprin-li09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.222",
+      "lon": "9.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI10L004",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lums",
+      "en": "Lums",
+      "slug": "lums-li10l004"
+    },
+    "code": {
+      "id": "LI10L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI10",
+      "level": 1,
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI10",
+        "level": 1,
+        "name": {
+          "local": "Ruggell",
+          "en": "Ruggell",
+          "slug": "ruggell-li10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.225",
+      "lon": "9.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L016",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hof",
+      "en": "Hof",
+      "slug": "hof-li04l016"
+    },
+    "code": {
+      "id": "LI04L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.127",
+      "lon": "9.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L017",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gnalp",
+      "en": "Gnalp",
+      "slug": "gnalp-li04l017"
+    },
+    "code": {
+      "id": "LI04L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.123",
+      "lon": "9.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L018",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ord",
+      "en": "Ord",
+      "slug": "ord-li04l018"
+    },
+    "code": {
+      "id": "LI04L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.116",
+      "lon": "9.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI01L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vorder Prufatscheng",
+      "en": "Vorder Prufatscheng",
+      "slug": "vorder-prufatscheng-li01l002"
+    },
+    "code": {
+      "id": "LI01L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI01",
+      "level": 1,
+      "name": {
+        "local": "Vaduz",
+        "en": "Vaduz",
+        "slug": "vaduz-li01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI01",
+        "level": 1,
+        "name": {
+          "local": "Vaduz",
+          "en": "Vaduz",
+          "slug": "vaduz-li01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.138",
+      "lon": "9.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI02L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Neugrutt",
+      "en": "Neugrutt",
+      "slug": "neugrutt-li02l001"
+    },
+    "code": {
+      "id": "LI02L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI02",
+      "level": 1,
+      "name": {
+        "local": "Triesen",
+        "en": "Triesen",
+        "slug": "triesen-li02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI02",
+        "level": 1,
+        "name": {
+          "local": "Triesen",
+          "en": "Triesen",
+          "slug": "triesen-li02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.088",
+      "lon": "9.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L019",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Barg",
+      "en": "Barg",
+      "slug": "barg-li04l019"
+    },
+    "code": {
+      "id": "LI04L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.14",
+      "lon": "9.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L020",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Valuna",
+      "en": "Valuna",
+      "slug": "valuna-li04l020"
+    },
+    "code": {
+      "id": "LI04L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.085",
+      "lon": "9.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L021",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Wangerberg",
+      "en": "Wangerberg",
+      "slug": "wangerberg-li04l021"
+    },
+    "code": {
+      "id": "LI04L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.106",
+      "lon": "9.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L022",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Zlinerbord",
+      "en": "Zlinerbord",
+      "slug": "zlinerbord-li04l022"
+    },
+    "code": {
+      "id": "LI04L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.121",
+      "lon": "9.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI02L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Welda Bongert",
+      "en": "Welda Bongert",
+      "slug": "welda-bongert-li02l002"
+    },
+    "code": {
+      "id": "LI02L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI02",
+      "level": 1,
+      "name": {
+        "local": "Triesen",
+        "en": "Triesen",
+        "slug": "triesen-li02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI02",
+        "level": 1,
+        "name": {
+          "local": "Triesen",
+          "en": "Triesen",
+          "slug": "triesen-li02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.086",
+      "lon": "9.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L023",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rackholtera",
+      "en": "Rackholtera",
+      "slug": "rackholtera-li04l023"
+    },
+    "code": {
+      "id": "LI04L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.12",
+      "lon": "9.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L024",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lavadina",
+      "en": "Lavadina",
+      "slug": "lavadina-li04l024"
+    },
+    "code": {
+      "id": "LI04L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.115",
+      "lon": "9.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L025",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bim Brunna",
+      "en": "Bim Brunna",
+      "slug": "bim-brunna-li04l025"
+    },
+    "code": {
+      "id": "LI04L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.125",
+      "lon": "9.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L026",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bim Stall",
+      "en": "Bim Stall",
+      "slug": "bim-stall-li04l026"
+    },
+    "code": {
+      "id": "LI04L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.14",
+      "lon": "9.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L027",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fura",
+      "en": "Fura",
+      "slug": "fura-li04l027"
+    },
+    "code": {
+      "id": "LI04L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.105",
+      "lon": "9.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L028",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Eggalti",
+      "en": "Eggalti",
+      "slug": "eggalti-li04l028"
+    },
+    "code": {
+      "id": "LI04L028",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.125",
+      "lon": "9.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L029",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hinderegga",
+      "en": "Hinderegga",
+      "slug": "hinderegga-li04l029"
+    },
+    "code": {
+      "id": "LI04L029",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.103",
+      "lon": "9.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L030",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Masescha",
+      "en": "Masescha",
+      "slug": "masescha-li04l030"
+    },
+    "code": {
+      "id": "LI04L030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.133",
+      "lon": "9.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI06L002",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Oberplanken",
+      "en": "Oberplanken",
+      "slug": "oberplanken-li06l002"
+    },
+    "code": {
+      "id": "LI06L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI06",
+      "level": 1,
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI06",
+        "level": 1,
+        "name": {
+          "local": "Planken",
+          "en": "Planken",
+          "slug": "planken-li06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.178",
+      "lon": "9.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI01L003",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fromahus",
+      "en": "Fromahus",
+      "slug": "fromahus-li01l003"
+    },
+    "code": {
+      "id": "LI01L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI01",
+      "level": 1,
+      "name": {
+        "local": "Vaduz",
+        "en": "Vaduz",
+        "slug": "vaduz-li01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI01",
+        "level": 1,
+        "name": {
+          "local": "Vaduz",
+          "en": "Vaduz",
+          "slug": "vaduz-li01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.132",
+      "lon": "9.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI06L003",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Nendeln",
+      "en": "Nendeln",
+      "slug": "nendeln-li06l003"
+    },
+    "code": {
+      "id": "LI06L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI06",
+      "level": 1,
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI06",
+        "level": 1,
+        "name": {
+          "local": "Planken",
+          "en": "Planken",
+          "slug": "planken-li06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.198",
+      "lon": "9.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L031",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Silum",
+      "en": "Silum",
+      "slug": "silum-li04l031"
+    },
+    "code": {
+      "id": "LI04L031",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.132",
+      "lon": "9.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L032",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Nasshagga",
+      "en": "Nasshagga",
+      "slug": "nasshagga-li04l032"
+    },
+    "code": {
+      "id": "LI04L032",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.117",
+      "lon": "9.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L033",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Under Bual",
+      "en": "Under Bual",
+      "slug": "under-bual-li04l033"
+    },
+    "code": {
+      "id": "LI04L033",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.122",
+      "lon": "9.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI11L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Betsche",
+      "en": "Betsche",
+      "slug": "betsche-li11l001"
+    },
+    "code": {
+      "id": "LI11L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI11",
+      "level": 1,
+      "name": {
+        "local": "Schellenberg",
+        "en": "Schellenberg",
+        "slug": "schellenberg-li11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI11",
+        "level": 1,
+        "name": {
+          "local": "Schellenberg",
+          "en": "Schellenberg",
+          "slug": "schellenberg-li11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.227",
+      "lon": "9.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L034",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vordersilum",
+      "en": "Vordersilum",
+      "slug": "vordersilum-li04l034"
+    },
+    "code": {
+      "id": "LI04L034",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.128",
+      "lon": "9.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LI04L035",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Boda",
+      "en": "Boda",
+      "slug": "boda-li04l035"
+    },
+    "code": {
+      "id": "LI04L035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI04",
+      "level": 1,
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI04",
+        "level": 1,
+        "name": {
+          "local": "Triesenberg",
+          "en": "Triesenberg",
+          "slug": "triesenberg-li04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.106",
+      "lon": "9.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

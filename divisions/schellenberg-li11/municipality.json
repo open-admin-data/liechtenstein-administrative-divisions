@@ -1,0 +1,33 @@
+{
+  "id": "LI11",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Schellenberg",
+    "en": "Schellenberg",
+    "slug": "schellenberg-li11"
+  },
+  "code": {
+    "id": "LI11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.231",
+    "lon": "9.547"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/schellenberg-li11/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

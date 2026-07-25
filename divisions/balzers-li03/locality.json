@@ -1,0 +1,47 @@
+[
+  {
+    "id": "LI03L001",
+    "level": 2,
+    "level_name": {
+      "local": "Ortschaft",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mals",
+      "en": "Mals",
+      "slug": "mals-li03l001"
+    },
+    "code": {
+      "id": "LI03L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LI03",
+      "level": 1,
+      "name": {
+        "local": "Balzers",
+        "en": "Balzers",
+        "slug": "balzers-li03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LI03",
+        "level": 1,
+        "name": {
+          "local": "Balzers",
+          "en": "Balzers",
+          "slug": "balzers-li03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.061",
+      "lon": "9.496"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

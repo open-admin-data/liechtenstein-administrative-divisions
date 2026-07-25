@@ -1,0 +1,19 @@
+# Triesen — Liechtenstein Administrative Divisions
+
+> 2 localitys
+> Code: LI02
+> Coordinates: 47.107, 9.528
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Neugrutt
+
+Code: LI02L001, Coordinates: 47.088, 9.523
+
+
+### Welda Bongert
+
+Code: LI02L002, Coordinates: 47.086, 9.528
+
+

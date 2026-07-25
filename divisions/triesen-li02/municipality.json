@@ -1,0 +1,33 @@
+{
+  "id": "LI02",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Triesen",
+    "en": "Triesen",
+    "slug": "triesen-li02"
+  },
+  "code": {
+    "id": "LI02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.107",
+    "lon": "9.528"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/triesen-li02/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

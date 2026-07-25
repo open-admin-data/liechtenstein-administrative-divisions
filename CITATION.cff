@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Liechtenstein Administrative Divisions Dataset"
+version: "2026.07"
+date-released: "2026-07-25"
+url: "https://github.com/open-admin-data/liechtenstein-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/liechtenstein-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - liechtenstein
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Liechtenstein's administrative hierarchy:
+  11 municipalitys, 56 localitys.
+  Bilingual with coordinates and postal codes where available.

@@ -1,0 +1,24 @@
+# Gamprin — Liechtenstein Administrative Divisions
+
+> 3 localitys
+> Code: LI09
+> Coordinates: 47.22, 9.506
+> Last updated: 2026-07-25. License: CC-BY-4.0.
+
+## Localitys
+
+### Bendern
+
+Code: LI09L001, Coordinates: 47.212, 9.507
+
+
+### Hofe
+
+Code: LI09L002, Coordinates: 47.223, 9.516
+
+
+### Studaberg
+
+Code: LI09L003, Coordinates: 47.222, 9.508
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "LI09L002",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Hofe",
+    "en": "Hofe",
+    "slug": "hofe-li09l002"
+  },
+  "code": {
+    "id": "LI09L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI09",
+    "level": 1,
+    "name": {
+      "local": "Gamprin",
+      "en": "Gamprin",
+      "slug": "gamprin-li09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI09",
+      "level": 1,
+      "name": {
+        "local": "Gamprin",
+        "en": "Gamprin",
+        "slug": "gamprin-li09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.223",
+    "lon": "9.516"
+  },
+  "metadata": {},
+  "source": {}
+}

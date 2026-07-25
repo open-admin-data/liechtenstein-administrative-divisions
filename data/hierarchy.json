@@ -1,0 +1,831 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/li/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/liechtenstein-administrative-divisions",
+  "data": [
+    {
+      "id": "LI01",
+      "name": {
+        "local": "Vaduz",
+        "en": "Vaduz",
+        "slug": "vaduz-li01"
+      },
+      "code": {
+        "id": "LI01",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI01L001",
+          "name": {
+            "local": "Erbi",
+            "en": "Erbi",
+            "slug": "erbi-li01l001"
+          },
+          "code": {
+            "id": "LI01L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI01L002",
+          "name": {
+            "local": "Vorder Prufatscheng",
+            "en": "Vorder Prufatscheng",
+            "slug": "vorder-prufatscheng-li01l002"
+          },
+          "code": {
+            "id": "LI01L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI01L003",
+          "name": {
+            "local": "Fromahus",
+            "en": "Fromahus",
+            "slug": "fromahus-li01l003"
+          },
+          "code": {
+            "id": "LI01L003",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI02",
+      "name": {
+        "local": "Triesen",
+        "en": "Triesen",
+        "slug": "triesen-li02"
+      },
+      "code": {
+        "id": "LI02",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI02L001",
+          "name": {
+            "local": "Neugrutt",
+            "en": "Neugrutt",
+            "slug": "neugrutt-li02l001"
+          },
+          "code": {
+            "id": "LI02L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI02L002",
+          "name": {
+            "local": "Welda Bongert",
+            "en": "Welda Bongert",
+            "slug": "welda-bongert-li02l002"
+          },
+          "code": {
+            "id": "LI02L002",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI03",
+      "name": {
+        "local": "Balzers",
+        "en": "Balzers",
+        "slug": "balzers-li03"
+      },
+      "code": {
+        "id": "LI03",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI03L001",
+          "name": {
+            "local": "Mals",
+            "en": "Mals",
+            "slug": "mals-li03l001"
+          },
+          "code": {
+            "id": "LI03L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI04",
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      },
+      "code": {
+        "id": "LI04",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI04L001",
+          "name": {
+            "local": "Malbun",
+            "en": "Malbun",
+            "slug": "malbun-li04l001"
+          },
+          "code": {
+            "id": "LI04L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L002",
+          "name": {
+            "local": "Steg",
+            "en": "Steg",
+            "slug": "steg-li04l002"
+          },
+          "code": {
+            "id": "LI04L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L003",
+          "name": {
+            "local": "Parsula",
+            "en": "Parsula",
+            "slug": "parsula-li04l003"
+          },
+          "code": {
+            "id": "LI04L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L004",
+          "name": {
+            "local": "Alpelti",
+            "en": "Alpelti",
+            "slug": "alpelti-li04l004"
+          },
+          "code": {
+            "id": "LI04L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L005",
+          "name": {
+            "local": "Steinascht",
+            "en": "Steinascht",
+            "slug": "steinascht-li04l005"
+          },
+          "code": {
+            "id": "LI04L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L006",
+          "name": {
+            "local": "Rotenboden",
+            "en": "Rotenboden",
+            "slug": "rotenboden-li04l006"
+          },
+          "code": {
+            "id": "LI04L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L007",
+          "name": {
+            "local": "Ruti",
+            "en": "Ruti",
+            "slug": "ruti-li04l007"
+          },
+          "code": {
+            "id": "LI04L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L008",
+          "name": {
+            "local": "Foppa",
+            "en": "Foppa",
+            "slug": "foppa-li04l008"
+          },
+          "code": {
+            "id": "LI04L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L009",
+          "name": {
+            "local": "Mitatsch",
+            "en": "Mitatsch",
+            "slug": "mitatsch-li04l009"
+          },
+          "code": {
+            "id": "LI04L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L010",
+          "name": {
+            "local": "Raibuhel",
+            "en": "Raibuhel",
+            "slug": "raibuhel-li04l010"
+          },
+          "code": {
+            "id": "LI04L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L011",
+          "name": {
+            "local": "Bi den undera Hotta",
+            "en": "Bi den undera Hotta",
+            "slug": "bi-den-undera-hotta-li04l011"
+          },
+          "code": {
+            "id": "LI04L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L012",
+          "name": {
+            "local": "Silumerbord",
+            "en": "Silumerbord",
+            "slug": "silumerbord-li04l012"
+          },
+          "code": {
+            "id": "LI04L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L013",
+          "name": {
+            "local": "Allmeina",
+            "en": "Allmeina",
+            "slug": "allmeina-li04l013"
+          },
+          "code": {
+            "id": "LI04L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L014",
+          "name": {
+            "local": "Bunda",
+            "en": "Bunda",
+            "slug": "bunda-li04l014"
+          },
+          "code": {
+            "id": "LI04L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L015",
+          "name": {
+            "local": "Gadami",
+            "en": "Gadami",
+            "slug": "gadami-li04l015"
+          },
+          "code": {
+            "id": "LI04L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L016",
+          "name": {
+            "local": "Hof",
+            "en": "Hof",
+            "slug": "hof-li04l016"
+          },
+          "code": {
+            "id": "LI04L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L017",
+          "name": {
+            "local": "Gnalp",
+            "en": "Gnalp",
+            "slug": "gnalp-li04l017"
+          },
+          "code": {
+            "id": "LI04L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L018",
+          "name": {
+            "local": "Ord",
+            "en": "Ord",
+            "slug": "ord-li04l018"
+          },
+          "code": {
+            "id": "LI04L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L019",
+          "name": {
+            "local": "Barg",
+            "en": "Barg",
+            "slug": "barg-li04l019"
+          },
+          "code": {
+            "id": "LI04L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L020",
+          "name": {
+            "local": "Valuna",
+            "en": "Valuna",
+            "slug": "valuna-li04l020"
+          },
+          "code": {
+            "id": "LI04L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L021",
+          "name": {
+            "local": "Wangerberg",
+            "en": "Wangerberg",
+            "slug": "wangerberg-li04l021"
+          },
+          "code": {
+            "id": "LI04L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L022",
+          "name": {
+            "local": "Zlinerbord",
+            "en": "Zlinerbord",
+            "slug": "zlinerbord-li04l022"
+          },
+          "code": {
+            "id": "LI04L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L023",
+          "name": {
+            "local": "Rackholtera",
+            "en": "Rackholtera",
+            "slug": "rackholtera-li04l023"
+          },
+          "code": {
+            "id": "LI04L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L024",
+          "name": {
+            "local": "Lavadina",
+            "en": "Lavadina",
+            "slug": "lavadina-li04l024"
+          },
+          "code": {
+            "id": "LI04L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L025",
+          "name": {
+            "local": "Bim Brunna",
+            "en": "Bim Brunna",
+            "slug": "bim-brunna-li04l025"
+          },
+          "code": {
+            "id": "LI04L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L026",
+          "name": {
+            "local": "Bim Stall",
+            "en": "Bim Stall",
+            "slug": "bim-stall-li04l026"
+          },
+          "code": {
+            "id": "LI04L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L027",
+          "name": {
+            "local": "Fura",
+            "en": "Fura",
+            "slug": "fura-li04l027"
+          },
+          "code": {
+            "id": "LI04L027",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L028",
+          "name": {
+            "local": "Eggalti",
+            "en": "Eggalti",
+            "slug": "eggalti-li04l028"
+          },
+          "code": {
+            "id": "LI04L028",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L029",
+          "name": {
+            "local": "Hinderegga",
+            "en": "Hinderegga",
+            "slug": "hinderegga-li04l029"
+          },
+          "code": {
+            "id": "LI04L029",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L030",
+          "name": {
+            "local": "Masescha",
+            "en": "Masescha",
+            "slug": "masescha-li04l030"
+          },
+          "code": {
+            "id": "LI04L030",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L031",
+          "name": {
+            "local": "Silum",
+            "en": "Silum",
+            "slug": "silum-li04l031"
+          },
+          "code": {
+            "id": "LI04L031",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L032",
+          "name": {
+            "local": "Nasshagga",
+            "en": "Nasshagga",
+            "slug": "nasshagga-li04l032"
+          },
+          "code": {
+            "id": "LI04L032",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L033",
+          "name": {
+            "local": "Under Bual",
+            "en": "Under Bual",
+            "slug": "under-bual-li04l033"
+          },
+          "code": {
+            "id": "LI04L033",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L034",
+          "name": {
+            "local": "Vordersilum",
+            "en": "Vordersilum",
+            "slug": "vordersilum-li04l034"
+          },
+          "code": {
+            "id": "LI04L034",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI04L035",
+          "name": {
+            "local": "Boda",
+            "en": "Boda",
+            "slug": "boda-li04l035"
+          },
+          "code": {
+            "id": "LI04L035",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI05",
+      "name": {
+        "local": "Schaan",
+        "en": "Schaan",
+        "slug": "schaan-li05"
+      },
+      "code": {
+        "id": "LI05",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI05L001",
+          "name": {
+            "local": "Moliholz",
+            "en": "Moliholz",
+            "slug": "moliholz-li05l001"
+          },
+          "code": {
+            "id": "LI05L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI06",
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      },
+      "code": {
+        "id": "LI06",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI06L001",
+          "name": {
+            "local": "Ober Stall",
+            "en": "Ober Stall",
+            "slug": "ober-stall-li06l001"
+          },
+          "code": {
+            "id": "LI06L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI06L002",
+          "name": {
+            "local": "Oberplanken",
+            "en": "Oberplanken",
+            "slug": "oberplanken-li06l002"
+          },
+          "code": {
+            "id": "LI06L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI06L003",
+          "name": {
+            "local": "Nendeln",
+            "en": "Nendeln",
+            "slug": "nendeln-li06l003"
+          },
+          "code": {
+            "id": "LI06L003",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI07",
+      "name": {
+        "local": "Eschen",
+        "en": "Eschen",
+        "slug": "eschen-li07"
+      },
+      "code": {
+        "id": "LI07",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI07L001",
+          "name": {
+            "local": "Riethof",
+            "en": "Riethof",
+            "slug": "riethof-li07l001"
+          },
+          "code": {
+            "id": "LI07L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI08",
+      "name": {
+        "local": "Mauren",
+        "en": "Mauren",
+        "slug": "mauren-li08"
+      },
+      "code": {
+        "id": "LI08",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI08L001",
+          "name": {
+            "local": "Berg",
+            "en": "Berg",
+            "slug": "berg-li08l001"
+          },
+          "code": {
+            "id": "LI08L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI08L002",
+          "name": {
+            "local": "Schaanwald",
+            "en": "Schaanwald",
+            "slug": "schaanwald-li08l002"
+          },
+          "code": {
+            "id": "LI08L002",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI09",
+      "name": {
+        "local": "Gamprin",
+        "en": "Gamprin",
+        "slug": "gamprin-li09"
+      },
+      "code": {
+        "id": "LI09",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI09L001",
+          "name": {
+            "local": "Bendern",
+            "en": "Bendern",
+            "slug": "bendern-li09l001"
+          },
+          "code": {
+            "id": "LI09L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI09L002",
+          "name": {
+            "local": "Hofe",
+            "en": "Hofe",
+            "slug": "hofe-li09l002"
+          },
+          "code": {
+            "id": "LI09L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI09L003",
+          "name": {
+            "local": "Studaberg",
+            "en": "Studaberg",
+            "slug": "studaberg-li09l003"
+          },
+          "code": {
+            "id": "LI09L003",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI10",
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      },
+      "code": {
+        "id": "LI10",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI10L001",
+          "name": {
+            "local": "Breita",
+            "en": "Breita",
+            "slug": "breita-li10l001"
+          },
+          "code": {
+            "id": "LI10L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI10L002",
+          "name": {
+            "local": "Loch",
+            "en": "Loch",
+            "slug": "loch-li10l002"
+          },
+          "code": {
+            "id": "LI10L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI10L003",
+          "name": {
+            "local": "Badal",
+            "en": "Badal",
+            "slug": "badal-li10l003"
+          },
+          "code": {
+            "id": "LI10L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "LI10L004",
+          "name": {
+            "local": "Lums",
+            "en": "Lums",
+            "slug": "lums-li10l004"
+          },
+          "code": {
+            "id": "LI10L004",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "LI11",
+      "name": {
+        "local": "Schellenberg",
+        "en": "Schellenberg",
+        "slug": "schellenberg-li11"
+      },
+      "code": {
+        "id": "LI11",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "LI11L001",
+          "name": {
+            "local": "Betsche",
+            "en": "Betsche",
+            "slug": "betsche-li11l001"
+          },
+          "code": {
+            "id": "LI11L001",
+            "iso": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "LI08",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mauren",
+    "en": "Mauren",
+    "slug": "mauren-li08"
+  },
+  "code": {
+    "id": "LI08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.218",
+    "lon": "9.544"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/mauren-li08/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}

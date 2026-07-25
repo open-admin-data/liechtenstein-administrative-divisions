@@ -1,0 +1,45 @@
+{
+  "id": "LI06L003",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Nendeln",
+    "en": "Nendeln",
+    "slug": "nendeln-li06l003"
+  },
+  "code": {
+    "id": "LI06L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI06",
+    "level": 1,
+    "name": {
+      "local": "Planken",
+      "en": "Planken",
+      "slug": "planken-li06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI06",
+      "level": 1,
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.198",
+    "lon": "9.543"
+  },
+  "metadata": {},
+  "source": {}
+}

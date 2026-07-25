@@ -1,0 +1,368 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/li/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/liechtenstein-administrative-divisions",
+  "data": [
+    {
+      "id": "LI01",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Vaduz",
+        "en": "Vaduz",
+        "slug": "vaduz-li01"
+      },
+      "code": {
+        "id": "LI01",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 3
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.141",
+        "lon": "9.521"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/vaduz-li01/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI02",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Triesen",
+        "en": "Triesen",
+        "slug": "triesen-li02"
+      },
+      "code": {
+        "id": "LI02",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.107",
+        "lon": "9.528"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/triesen-li02/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI03",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Balzers",
+        "en": "Balzers",
+        "slug": "balzers-li03"
+      },
+      "code": {
+        "id": "LI03",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.068",
+        "lon": "9.503"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/balzers-li03/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI04",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Triesenberg",
+        "en": "Triesenberg",
+        "slug": "triesenberg-li04"
+      },
+      "code": {
+        "id": "LI04",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 35
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.118",
+        "lon": "9.541"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/triesenberg-li04/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI05",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Schaan",
+        "en": "Schaan",
+        "slug": "schaan-li05"
+      },
+      "code": {
+        "id": "LI05",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.165",
+        "lon": "9.51"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/schaan-li05/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI06",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Planken",
+        "en": "Planken",
+        "slug": "planken-li06"
+      },
+      "code": {
+        "id": "LI06",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 3
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.185",
+        "lon": "9.544"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/planken-li06/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI07",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Eschen",
+        "en": "Eschen",
+        "slug": "eschen-li07"
+      },
+      "code": {
+        "id": "LI07",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.211",
+        "lon": "9.522"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/eschen-li07/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI08",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Mauren",
+        "en": "Mauren",
+        "slug": "mauren-li08"
+      },
+      "code": {
+        "id": "LI08",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.218",
+        "lon": "9.544"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/mauren-li08/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI09",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Gamprin",
+        "en": "Gamprin",
+        "slug": "gamprin-li09"
+      },
+      "code": {
+        "id": "LI09",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 3
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.22",
+        "lon": "9.506"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/gamprin-li09/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI10",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Ruggell",
+        "en": "Ruggell",
+        "slug": "ruggell-li10"
+      },
+      "code": {
+        "id": "LI10",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 4
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.233",
+        "lon": "9.525"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/ruggell-li10/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    },
+    {
+      "id": "LI11",
+      "level": 1,
+      "level_name": {
+        "local": "Gemeinde",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Schellenberg",
+        "en": "Schellenberg",
+        "slug": "schellenberg-li11"
+      },
+      "code": {
+        "id": "LI11",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "47.231",
+        "lon": "9.547"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/li/municipalities/schellenberg-li11/",
+        "api": "https://openadmindata.org/api/li/"
+      }
+    }
+  ]
+}

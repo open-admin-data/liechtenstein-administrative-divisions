@@ -1,0 +1,45 @@
+{
+  "id": "LI05L001",
+  "level": 2,
+  "level_name": {
+    "local": "Ortschaft",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Moliholz",
+    "en": "Moliholz",
+    "slug": "moliholz-li05l001"
+  },
+  "code": {
+    "id": "LI05L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "LI05",
+    "level": 1,
+    "name": {
+      "local": "Schaan",
+      "en": "Schaan",
+      "slug": "schaan-li05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LI05",
+      "level": 1,
+      "name": {
+        "local": "Schaan",
+        "en": "Schaan",
+        "slug": "schaan-li05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.156",
+    "lon": "9.511"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "LI06",
+  "level": 1,
+  "level_name": {
+    "local": "Gemeinde",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Planken",
+    "en": "Planken",
+    "slug": "planken-li06"
+  },
+  "code": {
+    "id": "LI06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.185",
+    "lon": "9.544"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/li/municipalities/planken-li06/",
+    "api": "https://openadmindata.org/api/li/"
+  }
+}
